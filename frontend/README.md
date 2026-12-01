@@ -6,9 +6,9 @@ The main goal of this project is to make blood donor discovery easier, organise 
 
 The application provides separate interfaces for Donors, Patients, Hospitals and Administrators.
 
+---
 
-
-Project Overview
+# Project Overview
 
 Finding suitable blood donors during emergencies can be difficult and time-consuming.
 
@@ -21,7 +21,7 @@ Blood Donor Connect aims to simplify this process by providing a central platfor
 
 ---
 
-Project Objectives
+# Project Objectives
 
 - Make blood donor discovery easier.
 - Provide a centralised blood request management system.
@@ -61,9 +61,9 @@ Project Objectives
 
 ---
 
-User Roles
+# User Roles
 
-1. Donor
+## 1. Donor
 
 - View donor dashboard.
 - Manage personal profile.
@@ -80,14 +80,14 @@ User Roles
 - Submit blood requests.
 - Track blood request status.
 
- 3. Hospital
+## 3. Hospital
 
 - View hospital dashboard.
 - Manage hospital profile.
 - View and manage blood requests.
 - Update request progress.
 
-4. Admin
+## 4. Admin
 
 - View admin dashboard.
 - Manage donor accounts.
@@ -97,8 +97,9 @@ User Roles
 
 ---
 
- Project Structure
+# Project Structure
 
+```text
 Blood-Donor-Connect/
 │
 └── frontend/
@@ -124,8 +125,9 @@ Blood-Donor-Connect/
     ├── package-lock.json
     ├── vite.config.js
     └── README.md
+```
 
-Folder Description
+## Folder Description
 
 | Folder / File | Description |
 |---|---|
@@ -142,22 +144,22 @@ Folder Description
 
 ---
 
-Application Pages
+# Application Pages
 
- Public Pages
+## Public Pages
 
 - Home
 - About Us
 - How It Works
 - Contact
 
- Authentication Pages
+## Authentication Pages
 
 - Login
 - Register
 - Forgot Password
 
-Donor Pages
+## Donor Pages
 
 - Donor Dashboard
 - Donor Profile
@@ -167,19 +169,19 @@ Donor Pages
 - Request History
 - Notifications
 
-Patient Pages
+## Patient Pages
 
 - Patient Dashboard
 - Patient Profile
 - Patient Request Tracking
 
-Hospital Pages
+## Hospital Pages
 
 - Hospital Dashboard
 - Hospital Profile
 - Manage Blood Requests
 
-Admin Pages
+## Admin Pages
 
 - Admin Dashboard
 - Manage Donors
@@ -189,9 +191,9 @@ Admin Pages
 
 ---
 
-Installation and Setup
+# Installation and Setup
 
-Prerequisites
+## Prerequisites
 
 Install the following software:
 
@@ -200,31 +202,31 @@ Install the following software:
 - Visual Studio Code
 - Git
 
-Step 1: Clone the Repository
+## Step 1: Clone the Repository
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-Step 2: Navigate to the Frontend Folder
+## Step 2: Navigate to the Frontend Folder
 
 ```bash
 cd Blood-Donor-Connect/frontend
 ```
 
- Step 3: Install Dependencies
+## Step 3: Install Dependencies
 
 ```bash
 npm install
 ```
 
-Step 4: Install Required Packages
+## Step 4: Install Required Packages
 
 ```bash
 npm install react-router-dom axios lucide-react
 ```
 
-Step 5: Start the Development Server
+## Step 5: Start the Development Server
 
 ```bash
 npm run dev
@@ -249,7 +251,7 @@ Open the local development URL displayed in your terminal.
 
 ---
 
-Application Workflow
+# Application Workflow
 
 1. User opens the Blood Donor Connect website.
 2. User registers or logs in.
@@ -261,7 +263,7 @@ Application Workflow
 
 ---
 
-Project Development Phases
+# Project Development Phases
 
 | Phase | Description | Status |
 |---|---|---|
@@ -347,7 +349,7 @@ Authentication: JWT
 
 ---
 
-Conclusion
+# Conclusion
 
 Blood Donor Connect aims to provide a simple and organised platform for connecting blood donors, patients and hospitals.
 
