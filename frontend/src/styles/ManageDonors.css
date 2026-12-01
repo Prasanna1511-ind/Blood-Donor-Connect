@@ -1,0 +1,174 @@
+.manage-donors {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f8fafc;
+}
+
+.manage-donors-header {
+  margin-bottom: 25px;
+}
+
+.manage-donors-header h1 {
+  color: #1e293b;
+  font-size: 28px;
+}
+
+.manage-donors-header p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.donor-filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.donor-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 12px 15px;
+  border-radius: 8px;
+  flex: 1;
+  max-width: 450px;
+}
+
+.donor-search svg {
+  color: #64748b;
+}
+
+.donor-search input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+}
+
+.donor-filters select {
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: white;
+}
+
+.donor-list {
+  display: grid;
+  gap: 18px;
+  max-width: 900px;
+}
+
+.donor-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.donor-info h3 {
+  color: #1e293b;
+}
+
+.donor-info > p {
+  color: #64748b;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.donor-meta {
+  display: flex;
+  gap: 18px;
+  margin-top: 12px;
+}
+
+.donor-meta span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.donor-meta svg {
+  color: #dc2626;
+}
+
+.donor-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.donor-status {
+  padding: 6px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.donor-status.active {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.donor-status.inactive {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.donor-actions button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 12px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.deactivate-btn {
+  background: #dc2626;
+}
+
+.activate-btn {
+  background: #16a34a;
+}
+
+.no-donors {
+  padding: 25px;
+  text-align: center;
+  color: #64748b;
+  background: white;
+  border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+  .manage-donors {
+    padding: 20px;
+  }
+
+  .donor-filters {
+    flex-direction: column;
+  }
+
+  .donor-search {
+    max-width: 100%;
+  }
+
+  .donor-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .donor-actions {
+    align-items: flex-start;
+  }
+}

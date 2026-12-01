@@ -1,0 +1,156 @@
+.notifications-page {
+  min-height: 80vh;
+  padding: 45px 8%;
+  background: #f8fafc;
+}
+
+.notifications-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 15px;
+}
+
+.notifications-heading h1 {
+  color: #1e293b;
+  font-size: 30px;
+}
+
+.notifications-heading p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.notification-count {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #dc2626;
+  background: #fee2e2;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.notification-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.notification-card.unread {
+  border-left: 4px solid #dc2626;
+}
+
+.notification-card.read {
+  opacity: 0.75;
+}
+
+.notification-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.notification-icon.success {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.notification-icon.request {
+  color: #dc2626;
+  background: #fee2e2;
+}
+
+.notification-icon.info {
+  color: #1d4ed8;
+  background: #dbeafe;
+}
+
+.notification-content {
+  flex: 1;
+}
+
+.notification-content h3 {
+  color: #1e293b;
+  font-size: 16px;
+}
+
+.notification-content p {
+  color: #64748b;
+  margin: 7px 0;
+  font-size: 14px;
+}
+
+.notification-content span {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.notification-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.notification-actions button {
+  border: none;
+  background: transparent;
+  color: #dc2626;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.delete-notification {
+  padding: 8px;
+}
+
+.empty-notifications {
+  text-align: center;
+  background: white;
+  padding: 60px 20px;
+  border-radius: 12px;
+  color: #64748b;
+}
+
+.empty-notifications svg {
+  color: #dc2626;
+  margin-bottom: 15px;
+}
+
+.empty-notifications h3 {
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 650px) {
+  .notifications-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .notification-card {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .notification-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}

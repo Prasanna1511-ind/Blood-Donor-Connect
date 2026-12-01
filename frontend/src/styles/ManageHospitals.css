@@ -1,0 +1,169 @@
+.manage-hospitals {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f8fafc;
+}
+
+.manage-hospitals-header {
+  margin-bottom: 25px;
+}
+
+.manage-hospitals-header h1 {
+  color: #1e293b;
+  font-size: 28px;
+}
+
+.manage-hospitals-header p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.hospital-filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.hospital-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 12px 15px;
+  border-radius: 8px;
+  flex: 1;
+  max-width: 450px;
+}
+
+.hospital-search svg {
+  color: #64748b;
+}
+
+.hospital-search input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+}
+
+.hospital-filters select {
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: white;
+}
+
+.hospital-list {
+  display: grid;
+  gap: 18px;
+  max-width: 900px;
+}
+
+.hospital-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.hospital-info h3 {
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.hospital-info p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #64748b;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.hospital-info p svg {
+  color: #dc2626;
+}
+
+.hospital-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.hospital-status {
+  padding: 6px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.hospital-status.approved {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.hospital-status.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.hospital-status.inactive {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.hospital-actions button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 12px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.approve-btn {
+  background: #16a34a;
+}
+
+.deactivate-hospital-btn {
+  background: #dc2626;
+}
+
+.no-hospitals {
+  padding: 25px;
+  text-align: center;
+  color: #64748b;
+  background: white;
+  border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+  .manage-hospitals {
+    padding: 20px;
+  }
+
+  .hospital-filters {
+    flex-direction: column;
+  }
+
+  .hospital-search {
+    max-width: 100%;
+  }
+
+  .hospital-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .hospital-actions {
+    align-items: flex-start;
+  }
+}

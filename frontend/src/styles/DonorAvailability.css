@@ -1,0 +1,114 @@
+.availability-page {
+  min-height: 80vh;
+  padding: 45px 8%;
+  background: #f8fafc;
+}
+
+.availability-heading {
+  margin-bottom: 35px;
+}
+
+.availability-heading h1 {
+  color: #1e293b;
+  font-size: 30px;
+}
+
+.availability-heading p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.availability-card {
+  max-width: 550px;
+  margin: auto;
+  padding: 40px 30px;
+  text-align: center;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.availability-icon {
+  color: #dc2626;
+  margin-bottom: 15px;
+}
+
+.availability-card h2 {
+  color: #1e293b;
+}
+
+.availability-description {
+  color: #64748b;
+  line-height: 1.7;
+  margin: 15px 0 25px;
+}
+
+.availability-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.availability-status.available {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.availability-status.unavailable {
+  color: #dc2626;
+  background: #fee2e2;
+}
+
+.availability-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.availability-actions button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 7px;
+  color: white;
+  font-weight: 600;
+}
+
+.available-btn {
+  background: #16a34a;
+}
+
+.unavailable-btn {
+  background: #dc2626;
+}
+
+.availability-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  text-align: left;
+  color: #64748b;
+  background: #f8fafc;
+  padding: 15px;
+  margin-top: 30px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.availability-note svg {
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .availability-page {
+    padding: 30px 5%;
+  }
+
+  .availability-card {
+    padding: 30px 20px;
+  }
+}

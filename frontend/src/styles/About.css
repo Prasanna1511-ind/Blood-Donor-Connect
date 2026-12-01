@@ -1,0 +1,193 @@
+/* About Hero */
+
+.about-hero {
+  padding: 90px 8%;
+  text-align: center;
+  background: #fff5f5;
+}
+
+.about-hero > span {
+  color: #dc2626;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-size: 14px;
+}
+
+.about-hero h1 {
+  color: #1e293b;
+  font-size: 48px;
+  margin: 20px 0;
+}
+
+.about-hero h1 span {
+  color: #dc2626;
+}
+
+.about-hero p {
+  max-width: 700px;
+  margin: auto;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Introduction */
+
+.about-intro {
+  padding: 80px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+.about-intro-icon {
+  min-width: 130px;
+  height: 130px;
+  background: #fee2e2;
+  color: #dc2626;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-intro-content {
+  max-width: 650px;
+}
+
+.about-intro-content h2 {
+  color: #1e293b;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.about-intro-content p {
+  color: #64748b;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+/* Mission */
+
+.about-mission {
+  padding: 80px 8%;
+  background: #f8fafc;
+}
+
+.about-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.about-heading span {
+  color: #dc2626;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.about-heading h2 {
+  color: #1e293b;
+  font-size: 35px;
+  margin-top: 15px;
+}
+
+.mission-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 950px;
+  margin: auto;
+}
+
+.mission-card {
+  background: white;
+  padding: 40px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.mission-icon {
+  color: #dc2626;
+  margin-bottom: 20px;
+}
+
+.mission-card h3 {
+  color: #1e293b;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.mission-card p {
+  color: #64748b;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* Objectives */
+
+.about-objectives {
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.objectives-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.objective-card {
+  padding: 35px 25px;
+  background: #fff5f5;
+  border-radius: 15px;
+  color: #dc2626;
+  transition: 0.3s;
+}
+
+.objective-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 25px rgba(220,38,38,0.1);
+}
+
+.objective-card h3 {
+  color: #1e293b;
+  margin: 18px 0 12px;
+}
+
+.objective-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .about-hero h1 {
+    font-size: 34px;
+  }
+
+  .about-intro {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .mission-container {
+    grid-template-columns: 1fr;
+  }
+
+  .objectives-container {
+    grid-template-columns: 1fr;
+  }
+
+  .about-heading h2 {
+    font-size: 28px;
+  }
+
+}
