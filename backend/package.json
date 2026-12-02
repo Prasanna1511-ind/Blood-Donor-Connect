@@ -1,0 +1,30 @@
+{
+  "name": "blood-donor-connect",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Prasanna1511-ind/Blood-Donor-Connect.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Prasanna1511-ind/Blood-Donor-Connect/issues"
+  },
+  "homepage": "https://github.com/Prasanna1511-ind/Blood-Donor-Connect#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.26.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
